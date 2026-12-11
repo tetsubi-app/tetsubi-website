@@ -178,3 +178,22 @@ kbd, .ui { font: inherit; font-weight: 600; color: var(--text); }
 .faq .wrap { max-width: 760px; }
 .faq h2 { margin-bottom: 20px; }
 .faq p { color: var(--text-2); }
+
+/* Screenshots */
+.shots figure { margin: 0; }
+.shots figcaption { margin-top: 10px; text-align: center; color: var(--text-3); font-size: 14px; }
+.shots img { display: block; width: 100%; height: auto; }
+.shot-mac { max-width: 1000px; margin: 0 auto; }
+.shot-mac img { filter: drop-shadow(0 24px 48px rgba(0, 0, 0, 0.55)); }
+.shot-row { display: grid; gap: 24px; margin: 48px auto; }
+.shot-phones { grid-template-columns: repeat(3, 1fr); max-width: 900px; }
+.shot-phones img { border-radius: 13% / 6%; box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5); }
+.shot-tablets { grid-template-columns: repeat(2, 1fr); max-width: 900px; }
+.shot-tablets img { border-radius: 3% / 2.25%; box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5); }
+@media (max-width: 640px) {
+  /* Phones and tablets scroll sideways rather than shrink to nothing. */
+  .shot-row { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 16px; margin: 32px -16px; padding: 0 16px 24px; }
+  .shot-row figure { flex: 0 0 auto; scroll-snap-align: center; }
+  .shot-phones figure { width: 62vw; }
+  .shot-tablets figure { width: 80vw; }
+}
