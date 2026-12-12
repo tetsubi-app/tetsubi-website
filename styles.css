@@ -183,7 +183,8 @@ kbd, .ui { font: inherit; font-weight: 600; color: var(--text); }
 .shots figure { margin: 0; }
 .shots figcaption { margin-top: 10px; text-align: center; color: var(--text-3); font-size: 14px; }
 .shots img { display: block; width: 100%; height: auto; }
-.shot-mac { max-width: 1000px; margin: 0 auto; }
+.shots .shot-mac { max-width: 1000px; margin: 0 auto; }
+.shots .shot-mac + .shot-mac { margin-top: 48px; }
 .shot-duo { grid-template-columns: 1fr 2.07fr; max-width: 900px; align-items: end; }
 .shot-duo img { filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.5)); }
 .shot-mac img { filter: drop-shadow(0 24px 48px rgba(0, 0, 0, 0.55)); }
