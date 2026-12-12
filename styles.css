@@ -184,7 +184,7 @@ kbd, .ui { font: inherit; font-weight: 600; color: var(--text); }
 .shots figcaption { margin-top: 10px; text-align: center; color: var(--text-3); font-size: 14px; }
 .shots img { display: block; width: 100%; height: auto; }
 .shot-mac { max-width: 1000px; margin: 0 auto; }
-.shot-duo { max-width: 760px; margin: 0 auto 48px; }
+.shot-duo { grid-template-columns: 1fr 2.07fr; max-width: 900px; align-items: end; }
 .shot-duo img { filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.5)); }
 .shot-mac img { filter: drop-shadow(0 24px 48px rgba(0, 0, 0, 0.55)); }
 .shot-row { display: grid; gap: 24px; margin: 48px auto; }
@@ -198,4 +198,6 @@ kbd, .ui { font: inherit; font-weight: 600; color: var(--text); }
   .shot-row figure { flex: 0 0 auto; scroll-snap-align: center; }
   .shot-phones figure { width: 62vw; }
   .shot-tablets figure { width: 80vw; }
+  .shot-duo figure:first-child { width: 52vw; }
+  .shot-duo figure:last-child { width: 88vw; }
 }
